@@ -80,10 +80,6 @@ The Sales Performance Dashboard presents key performance indicators (KPIs), incl
 
 It also includes visualizations for customer, product, category, regional, delivery, sales channel, and order status analysis.
 
-**Dashboard Screenshot:**
-
-_Add your actual Excel dashboard screenshot here._
-
 ## 8. Key Business Insights
 
 Based on the workbook analysis:
