@@ -1,161 +1,153 @@
 # 📊 Data Intelligence Dashboard – Excel Final Project
 
-An interactive **Data Intelligence Dashboard** built using Microsoft Excel to analyze customer transactions, sales performance, profitability, customer behavior, and business trends.
+An interactive **Sales Performance & Business Data Intelligence Dashboard** developed using Microsoft Excel to analyze customer transactions, revenue, profitability, product performance, and business trends.
 
-This project demonstrates practical skills in **Data Analysis, Advanced Excel, Statistical Analysis, Data Visualization, and Business Intelligence**.
+## 1. Project Overview
 
----
+This project focuses on transforming raw business transaction data into meaningful insights using Excel formulas, lookup functions, PivotTables, statistical analysis, and interactive dashboard visualizations.
 
-## 📌 Project Overview
+The workbook provides an overview of sales performance and helps understand customer behavior, product performance, and business operations.
 
-**Project Name:** Data Intelligence Dashboard  
-**Tool:** Microsoft Excel 2013  
-**Project Type:** Data Analytics & Business Intelligence  
-**Dataset:** Customer Transaction Dataset (200+ Records)
+## 2. Project Objectives
 
-### 🎯 Objective
+- Analyze sales and profitability.
+- Understand customer purchasing patterns.
+- Identify top-performing products and categories.
+- Compare regional and city-wise performance.
+- Evaluate delivery methods and sales channels.
+- Present business insights through an interactive dashboard.
+- Apply advanced Excel functions and statistical techniques.
 
-The main objective of this project is to transform raw customer transaction data into meaningful business insights using Excel formulas, PivotTables, statistical analysis, and interactive dashboards.
+## 3. Dataset Information
 
----
+- **Total Records:** 300
+- **Total Customers:** 300
+- **Total Orders:** 300
+- **Total Quantity Sold:** 1,003
 
-## 🛠️ Tools & Technologies
+The dataset includes information related to customers, products, categories, regions, cities, sales channels, payment methods, delivery types, and order statuses.
 
-- Microsoft Excel 2013
-- Advanced Excel Formulas
-- PivotTables & PivotCharts
+## 4. Tools & Technologies
+
+- Microsoft Excel
+- Excel Formulas & Functions
+- PivotTables and PivotCharts
 - Conditional Formatting
 - Data Validation
-- What-If Analysis
-- Data Analysis ToolPak
-- Regression Analysis
-- Data Visualization
-- Interactive Slicers & Timelines
-
----
-
-## 📂 Project Structure
-
-The workbook contains the following major sections:
-
-1. **Final Project Dataset** – Raw customer transaction data.
-2. **Data Analysis** – Calculations, formulas, and business analysis.
-3. **Customer Analysis** – Top 10 customers by revenue and orders.
-4. **Product Analysis** – Product-wise revenue and profit.
-5. **Category Analysis** – Category-wise sales performance.
-6. **Region Analysis** – Region-wise sales performance.
-7. **City Analysis** – City-wise sales performance.
-8. **Sales Channel Analysis** – Performance by sales channel.
-9. **Payment Analysis** – Payment method distribution.
-10. **Delivery Analysis** – Delivery status analysis.
-11. **Order Analysis** – Order status analysis.
-12. **Statistical Analysis** – Descriptive statistics and regression analysis.
-13. **Dashboard** – Interactive business intelligence dashboard.
-
----
-
-## 📈 Key Performance Indicators (KPIs)
-
-The dashboard tracks important business performance indicators:
-
-| KPI | Description |
-|---|---|
-| Total Revenue | Overall revenue generated |
-| Total Profit | Overall profit earned |
-| Total Orders | Total number of orders |
-| Quantity Sold | Total units sold |
-| Average Order Value | Average revenue per order |
-| Average Profit | Average profit per order |
-
----
-
-## 📊 Data Analysis & Visualizations
-
-### 1. Customer Analysis
-- Top 10 Customers by Revenue
-- Top 10 Customers by Number of Orders
-
-### 2. Product Analysis
-- Product-wise Total Revenue
-- Product-wise Total Profit
-
-### 3. Category Analysis
-- Category-wise Sales Performance
-
-### 4. Geographical Analysis
-- Region-wise Sales
-- City-wise Sales
-
-### 5. Sales & Operations Analysis
-- Sales Channel Analysis
-- Payment Method Analysis
-- Delivery Status Analysis
-- Order Status Analysis
-
-### 6. Statistical Analysis
-- Descriptive Statistics – Net Revenue
-- Descriptive Statistics – Profit
-- Regression Analysis – Profit vs Net Revenue
-
-### 7. Advanced Excel Analysis
-- Date & Time Functions
-- Customer Analysis using Excel formulas
-- Conditional Formatting
 - What-If Analysis
 - Goal Seek
-- Scenario Analysis
-- Data Validation
-- PivotTables and PivotCharts
+- Data Analysis ToolPak
+- Regression Analysis
+
+## 5. Excel Functions Used
+
+| Category | Functions |
+|---|---|
+| Lookup | VLOOKUP, HLOOKUP, XLOOKUP |
+| Reference | INDEX, MATCH |
+| Logical | IF, AND, OR |
+| Counting | COUNTIF, COUNTIFS |
+| Summation | SUMIF, SUMIFS |
+| Average | AVERAGEIF, AVERAGEIFS |
+| Ranking | RANK, LARGE, SMALL |
+| Other | ISNUMBER, TEXT |
+
+## 6. Data Analysis & PivotTables
+
+The project includes analysis of:
+
+- Customer performance and segmentation
+- Product-wise revenue and profit
+- Category-wise sales
+- Region-wise and city-wise revenue
+- Sales channel performance
+- Payment method analysis
+- Delivery type analysis
+- Order status analysis
+
+PivotTables and PivotCharts are used to summarize and visualize business data.
+
+## 7. Dashboard Preview
+
+The Sales Performance Dashboard presents key performance indicators (KPIs), including:
+
+- Total Revenue
+- Total Profit
+- Average Order Value
+- Total Orders
+- Quantity Sold
+- Average Profit
+
+It also includes visualizations for customer, product, category, regional, delivery, sales channel, and order status analysis.
+
+**Dashboard Screenshot:**
+
+_Add your actual Excel dashboard screenshot here._
+
+## 8. Key Business Insights
+
+Based on the workbook analysis:
+
+| Metric | Result |
+|---|---:|
+| Total Revenue | ₹176,327.58 |
+| Total Profit | ₹36,499.58 |
+| Total Orders | 300 |
+| Quantity Sold | 1,003 |
+| Average Order Value | ₹587.76 |
+
+Additional findings:
+
+- Same-day delivery generated ₹67,578.98 in revenue.
+- Express delivery generated ₹57,999.73 in revenue.
+- Total profit represents approximately 20.7% of total revenue.
+
+## 9. Statistical Analysis
+
+Statistical analysis was performed on Net Revenue and Profit using:
+
+**Descriptive Statistics**
+- Mean
+- Median
+- Mode
+- Standard Deviation
+- Standard Error
+
+**Regression Analysis**
+- Profit vs. Net Revenue
+- Regression Statistics
+- R-squared
+- Regression Coefficients
+- P-values
+- Residual Analysis
+
+**Regression Result:** R² = 0.7825 (approximately 78.25%).
+
+## 10. What-If Analysis & Goal Seek
+
+What-If Analysis and Goal Seek were used to explore how changes in sales growth could affect profitability and to identify the growth rate needed to achieve a target profit.
+
+## 11. How to Use the Workbook
+
+1. Open `Final_Project.xlsx` in a compatible version of Microsoft Excel.
+2. Explore the available worksheets.
+3. Review the customer, product, and sales analysis.
+4. Explore the PivotTables and statistical analysis.
+5. Open the Dashboard worksheet to view the overall business performance.
+
+## 12. Project File
+
+- `Final_Project.xlsx` – Complete Excel workbook.
+- `README.md` – Project documentation.
+
+## 13. Author
+
+**Vishwa Makwana**
+
+Bachelor of Business Administration (BBA) Student
+
+**Areas of Interest:** Data Analytics | Data Science | Business Intelligence
 
 ---
 
-## 📉 Dashboard Features
-
-The interactive dashboard provides a consolidated view of business performance.
-
-**Key Features:**
-- KPI Cards for business performance.
-- Revenue and Profit Analysis.
-- Customer Performance Analysis.
-- Product and Category Analysis.
-- Region and City Performance.
-- Sales Channel and Payment Analysis.
-- Delivery and Order Status Analysis.
-- Interactive Slicers and Filters.
-- Dynamic Charts and Visualizations.
-
----
-
-## 💡 Key Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Cleaning and analyzing transaction data.
-- Applying advanced Excel formulas.
-- Performing customer and product analysis.
-- Building interactive PivotTables and PivotCharts.
-- Understanding business KPIs.
-- Performing descriptive statistical analysis.
-- Understanding regression analysis.
-- Creating professional business dashboards.
-- Converting raw data into meaningful business insights.
-
----
-
-## 🎓 Skills Demonstrated
-
-`Microsoft Excel` `Data Analysis` `Business Intelligence` `Data Visualization` `PivotTables` `PivotCharts` `Statistical Analysis` `Regression Analysis` `Dashboard Development` `Business Analytics`
-
----
-
-## 👨‍💻 Author
-
-BBA – Data Science Student
-
-**Career Interest:** Data Analytics | Data Science | Business Intelligence
-
----
-
-⭐ If you find this project useful, feel free to explore the repository!
-
-**Thank you for visiting my project!**
+*This project demonstrates practical learning and application of Microsoft Excel for business data analysis and visualization.*
